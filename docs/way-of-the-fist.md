@@ -2,6 +2,19 @@
 
 Fist weapons: items equipped in a weapon slot that fight as fists (Martial Arts) and are worn on the hands.
 
+## Shops
+
+`FistWeapons.Sales` adds every fist weapon to two VENDOR_LISTs, each in one change:
+
+| List | Who stocks from it |
+| --- | --- |
+| `weapon vendor Ronin` (`1026-gamedata.base`) | the Ronin weapon shops and the Shinobi Thieves' ninja tower squad |
+| `shinobi gear` (`42079-rebirth.mod`) | the Shinobi Trader and the Thieves Guild shops |
+
+A shop stocks a weapon only when one of its list's `weapon manufacturers` has it in `weapon types` (engine `VendorList.From`, as the game's
+"No valid manufacturer found for weapon"). So the fist weapons also join the `weapon types` of the three makers both lists name: Metal Purity
+(`917-gamedata.base`), Old-Eye Blades (`927-gamedata.base`) and Catun Scrapmaster (`1057-gamedata.base`).
+
 ## Beak Gauntlets
 
 | | |
@@ -10,7 +23,7 @@ Fist weapons: items equipped in a weapon slot that fight as fists (Martial Arts)
 | Copied from | the game's `FISTS`: `skill category` 5, `length` 18, `indoors mod` 8 |
 | Damage | cut x1.4, blunt x0.6, bleed x0.6, armour penetration 0.1, robots x0.8 |
 | Item | value 3000, 4 kg, 4 x 1 inventory squares (fits the hip and back slots, which take weapons only upright); icon `WayOfTheFist/icons/` |
-| Sold by | the Ronin weapon smiths (`weapon vendor Ronin`, `1026-gamedata.base`), with their manufacturers (`FistWeapons`) |
+| Sold by | the Ronin weapon smiths and the Shinobi Thieves' traders ([Shops](#shops)) |
 | Model | `WayOfTheFist/ItemModels/beak-gauntlet.glb`, 0.6 m, one on each hand, the handle in the closed fingers and the skull on the back of the hand ([structures](structures.md#worn-on-the-hands)) |
 
 - Equipped at the hip or back it makes the wearer fight unarmed with the gauntlets' multipliers, and shows on both forearms and hands whether
@@ -28,7 +41,7 @@ Fist weapons: items equipped in a weapon slot that fight as fists (Martial Arts)
 | Copied from | the game's `FISTS`, as the Beak Gauntlets |
 | Damage | cut x0.8, blunt x1.4, bleed x0.3, armour penetration 0.15, robots x1.1 |
 | Item | value 3500, 5 kg, 4 x 1 inventory squares; icon `WayOfTheFist/icons/` |
-| Sold by | the Ronin weapon smiths, with the Beak Gauntlets |
+| Sold by | as the Beak Gauntlets |
 | Model | `WayOfTheFist/ItemModels/dog-knuckles.glb`, 0.6 m, one on each forearm: the forearm bone runs along the sleeve's middle and the wrist sits 36% of the length from the cuff, so the fist is inside the dog's head; skinned to the forearm |
 | Hands | `hide hands` set: the wearer's hands are hidden while it is worn (engine `docs/characters.md` "Worn unarmed weapons"; MeitouClientSandbox `fork`). On an engine without it the hands show inside the head |
 
@@ -40,5 +53,5 @@ Fist weapons: items equipped in a weapon slot that fight as fists (Martial Arts)
 | Copied from | the game's `FISTS`, as the Beak Gauntlets |
 | Damage | cut x1.2, blunt x1.1, bleed x0.5, armour penetration 0.2, robots x1 |
 | Item | value 4000, 6 kg, 4 x 1 inventory squares; icon `WayOfTheFist/icons/` |
-| Sold by | the Ronin weapon smiths, with the other fist weapons |
+| Sold by | as the Beak Gauntlets |
 | Model | `WayOfTheFist/ItemModels/crab-foot.glb`, 0.7 m, one on each forearm: the forearm through the sleeve, the palm on the strap under it and the fist below the shell's rim; follows the hand, so the shell bends with the wrist |

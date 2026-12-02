@@ -18,7 +18,7 @@ public sealed class WayOfTheFistMod : IMod, IModDataPhase
         BeakGauntlets.Add(c);
         DogKnuckles.Add(c);
         CrabFoot.Add(c);
-        FistWeapons.SellAtRonin(c, BeakGauntlets.Weapon, DogKnuckles.Weapon, CrabFoot.Weapon);
+        foreach (var sale in FistWeapons.Sales(c.Data, BeakGauntlets.Weapon, DogKnuckles.Weapon, CrabFoot.Weapon)) c.Apply(sale);
     }
 
     public void Initialize(ModContext c)

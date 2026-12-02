@@ -7,7 +7,7 @@ namespace WayOfTheFist;
 /// <summary>
 /// The Crab Foot (docs/way-of-the-fist.md): a WEAPON of <c>skill category</c> 5 (Unarmed) copied from the game's <c>FISTS</c>, a strapped sleeve on
 /// each forearm ending in a crab's shell over the fist, which grips the strap below the sleeve (<c>ItemModels/crab-foot.glb</c>, following the hand),
-/// sold by the Ronin weapon smiths (<see cref="FistWeapons"/>).
+/// sold by the Ronin weapon smiths and the Shinobi traders (<see cref="FistWeapons"/>).
 /// </summary>
 public static class CrabFoot
 {
