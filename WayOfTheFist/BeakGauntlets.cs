@@ -7,7 +7,7 @@ namespace WayOfTheFist;
 /// <summary>
 /// The Beak Gauntlets (docs/way-of-the-fist.md): a WEAPON of <c>skill category</c> 5 (Unarmed) copied from the game's <c>FISTS</c>, so it fights
 /// with Martial Arts as fists do with its own cut, bleed and penetration, worn on both hands (<c>ItemModels/beak-gauntlet.glb</c>, engine
-/// docs/characters.md "Worn unarmed weapons"), and sold by the Ronin weapon smiths (<see cref="FistWeapons"/>).
+/// docs/characters.md "Worn unarmed weapons"), and sold by the Ronin weapon smiths and the Shinobi traders (<see cref="FistWeapons"/>).
 /// </summary>
 public static class BeakGauntlets
 {

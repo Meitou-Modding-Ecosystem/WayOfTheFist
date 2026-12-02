@@ -7,7 +7,8 @@ namespace WayOfTheFist;
 /// <summary>
 /// The Dog Knuckles (docs/way-of-the-fist.md): a WEAPON of <c>skill category</c> 5 (Unarmed) copied from the game's <c>FISTS</c>, a strapped
 /// sleeve on each forearm ending in a dog's head that swallows the fist (<c>ItemModels/dog-knuckles.glb</c>), with the wearer's hands hidden while
-/// it is worn (engine docs/characters.md "Worn unarmed weapons"), sold by the Ronin weapon smiths (<see cref="FistWeapons"/>).
+/// it is worn (engine docs/characters.md "Worn unarmed weapons"), sold by the Ronin weapon smiths and the Shinobi traders
+/// (<see cref="FistWeapons"/>).
 /// </summary>
 public static class DogKnuckles
 {
