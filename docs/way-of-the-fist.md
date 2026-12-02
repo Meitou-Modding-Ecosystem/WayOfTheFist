@@ -15,6 +15,22 @@ A shop stocks a weapon only when one of its list's `weapon manufacturers` has it
 "No valid manufacturer found for weapon"). So the fist weapons also join the `weapon types` of the three makers both lists name: Metal Purity
 (`917-gamedata.base`), Old-Eye Blades (`927-gamedata.base`) and Catun Scrapmaster (`1057-gamedata.base`).
 
+## Who carries them
+
+`FistFighters.Arming` adds every fist weapon to the `weapons` list of the game's characters built to fight unarmed (high Martial Arts, no
+weapon of their own): one each, at the hip (v1 0), at an absolute chance of 10% (v2). A character's hip weapons are one roll, so a carrier
+has one of the three 30% of the time and fights with bare fists otherwise.
+
+| Character | Who |
+| --- | --- |
+| `Anti-Slaver unarmed` (`62177-rebirth.mod`) | the Anti-Slavers' patrols and base squads |
+| `Anti-Slaver` (`62180-rebirth.mod`) | the Anti-Slaver recruits |
+| `Anti-Slaver unarmed HQ` (`1535070-__November6.mod`) | Tinfist's HQ guards |
+| `Karate Drifter` (`96180-rebirth.mod`) | the Drifters' Karate Seeker |
+
+Tinfist himself is left as he is. The engine fights a worn fist weapon as fists and draws it on the hands (engine `docs/characters.md` "Worn
+unarmed weapons").
+
 ## Beak Gauntlets
 
 | | |
