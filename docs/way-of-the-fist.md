@@ -71,3 +71,9 @@ unarmed weapons").
 | Item | value 4000, 6 kg, 4 x 1 inventory squares; icon `WayOfTheFist/icons/` |
 | Sold by | as the Beak Gauntlets |
 | Model | `WayOfTheFist/ItemModels/crab-foot.glb`, 0.7 m, one on each forearm: the forearm through the sleeve, the palm on the strap under it and the fist below the shell's rim; follows the hand, so the shell bends with the wrist |
+
+## What's new
+
+Once a world runs, when the mod is newer than the version the player last saw, the shared What's new window (GutenStructure
+docs/whats-new.md) lists each release since from `WayOfTheFist/changes.json` (newest first). Its X, Esc or a click outside it closes it and keeps
+the version in the hidden setting `SeenVersion`. Each player-facing version bump adds an entry at the top.
