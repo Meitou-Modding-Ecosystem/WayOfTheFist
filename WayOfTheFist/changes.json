@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.4.2",
+    "lines": [
+      "Works with Meitou 0.23.0 and newer again."
+    ]
+  },
+  {
     "version": "0.4.1",
     "lines": [
       "New fist weapons: the Dog Knuckles and the Crab Foot, and a new Beak Gauntlets model that follows the forearm.",
